@@ -1,0 +1,185 @@
+.displayer-container{
+    background-color: aliceblue;
+    height:100vh;
+    width:100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position:relative;
+}
+
+.kanban-board{
+    display:flex;
+    width:95%;
+    justify-content: space-between;
+    
+
+}
+
+.kanban-board > div{
+    width:220px;
+    height:600px;
+    box-shadow: 0px 0px 5px 0px rgba(0 , 0,  0,  0.5);
+    border-radius: 20px;
+    background-color: white;
+
+}
+.extra-styles{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom:10px;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-y: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.add-task{
+    width:400px;
+    height:fit-content;
+    background-color:white;
+    box-shadow: 0px 0px 5px 0px rgba(0 , 0,  0,  0.5);
+    position:fixed;
+    top:calc(50% - 150px);
+    left:calc(50% - 200px);
+}
+.cross-button{
+    position:absolute;
+    left:calc(100% - 40px);
+    width:40px;
+    height:25px;
+    border:none;
+    background-color:rgb(252, 24, 24);
+    color:white;
+}
+.cross-button:hover{
+    background-color:rgb(209, 18, 18);
+    cursor: pointer;
+}
+
+.input-headings{
+    margin-left:10px;
+}
+.input-styles{
+    height:30px;
+    width:95%;
+    border:2px solid black;
+    border-radius:5px;
+    font-size: medium;
+}
+.input-styles-for-description{
+    height:70px;
+    width:95%;
+    border:2px solid black;
+    border-radius:5px;
+    font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    outline: none;
+    resize: none;
+}
+.radio-div{
+    display:flex;
+    justify-content: space-between;
+    width:90%;
+    margin-bottom: 10px;
+}
+.add-task-btn{
+    background-color:green;
+    color:white;
+    margin-top:10px;
+    margin-bottom:10px;
+    padding:5px 10px 5px 10px;
+    font-size:medium;
+    
+}
+.add-task-btn:hover{
+    cursor:pointer;
+}
+.task-radio{
+    width:16px;
+}
+.task-container{
+    width:190px;
+    
+
+}
+.task-div{
+    background-color: #E3F2FD;
+    padding:5px 10px 5px 10px;
+    text-align: center;
+    width: 190px; 
+    height:35px;
+    box-sizing: border-box; 
+    display:flex;
+    justify-content: space-between;
+    position:relative;
+}
+.task-name{
+    margin:auto;
+}
+.task-div:hover{
+    cursor:grab;
+}
+.deleteIcon{
+    width:20px;
+    display: none; 
+    position: absolute; 
+    top: 5px;       
+    right:2px;
+}
+.deleteIcon:hover{
+    cursor:pointer;
+}
+.task-div:hover .deleteIcon{
+    display:inline;
+}
+
+.task-div:hover .task-name{
+    display:inline;
+}
+* {
+  pointer-events: auto !important;
+}
+@media (min-width: 1000px) {
+  .kanban-board{
+    display:flex;
+    width:95%;
+    justify-content: space-around;
+  }
+  .kanban-board > div{
+    width:300px;
+    height:600px;
+    box-shadow: 0px 0px 5px 0px rgba(0 , 0,  0,  0.5);
+    border-radius: 20px;
+    background-color: white;
+
+  }
+  
+
+}
+
+@media (min-width: 850px) {
+  .kanban-board{
+    display:flex;
+    width:95%;
+    justify-content: space-around;
+  }
+  .kanban-board > div{
+    width:250px;
+    height:600px;
+    box-shadow: 0px 0px 5px 0px rgba(0 , 0,  0,  0.5);
+    border-radius: 20px;
+    background-color: white;
+
+  }
+  
+
+}
+.indicator{
+    transform: scale(1.2);
+    box-shadow: 0px 0px 5px 0px rgba(0 , 0,  0,  0.5);
+}

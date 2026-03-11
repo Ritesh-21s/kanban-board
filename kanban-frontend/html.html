@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f2f2f2;
+      position:relative
+    }
+
+    .board {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .column {
+      width: 250px;
+      min-height: 400px;
+      background: #e0e0e0;
+      padding: 10px;
+      border-radius: 8px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+
+    .card {
+        width: 120px;
+        padding: 10px;
+        background: white;
+        border: 1px solid black;
+        cursor: grab;
+        user-select: none;
+    }
+    .column-heading{
+        margin-bottom: 0px;
+      
+    }
+    .indicator{
+      transform:scale(1.2);
+      box-shadow:0px 0px 5px 0px rgba(0 , 0, 0, 0.5);
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="board">
+    <div class="column" data-column="todo">
+      <h3 class="column-heading">TODO</h3>
+      <div class="card" data-column="todo">Learn JS</div>
+      <div class="card" data-column="todo">Build Kanban</div>
+    </div>
+
+    <div class="column" data-column="progress">
+      <h3 class="column-heading">IN PROGRESS</h3>
+    </div>
+
+    <div class="column" data-column="done">
+      <h3 class="column-heading">DONE</h3>
+    </div>
+  </div>
+  <script src="./drag.js"></script>
+</body>
+</html>
